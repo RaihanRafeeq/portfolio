@@ -11,7 +11,7 @@ Use Chrome DevTools (`F12` then `Ctrl+Shift+M`) to test desktop, tablet, and pho
 ## Publish on GitHub Pages
 
 1. Create a new public GitHub repository, ideally `RaihanRafeeq.github.io` if you want your website at `https://raihanrafeeq.github.io/`, or use another repository name for a project URL.
-2. Upload `index.html`, `favicon.svg`, and `CV_AI_UAE.pdf` to the repository root. Keep all three together.
+2. Upload `index.html`, `favicon.svg`, `Raihan_Rafeeq_CV.pdf`, and the `fonts/` folder to the repository root.
 3. Open repository **Settings → Pages**, choose **Deploy from a branch**, select **main** and **/(root)**, then Save.
 4. Wait for GitHub Pages to publish; open the URL shown in Settings → Pages.
 5. After you know the final URL, add an absolute `<link rel="canonical" href="https://YOUR-FINAL-URL/">` in `<head>` and set `og:url` to the same URL. Don't add a guessed canonical URL before choosing the repository.
